@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe - Discover Delicious Recipes</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="" logo>RecipeNest</h1>
+
+        <ul class="nav-link">
+          <li><a href="#home">home</a></li>
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#About">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--   Hero-Section   -->
+    <section class="hero" id="home">
+      <div class="hero-section">
+        <h2>Discover Your Next Favourite Recipe</h2>
+        <p>Find delicious recipes and bring happiness to your kitchen.</p>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Search recipes..."
+          />
+          <button id="search-button">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <!--   Categories Section   -->
+    <section class="categories" id="categories">
+      <h2>Explore Categories</h2>
+      <div class="categories-list">
+        <button>All</button>
+        <button>Breakfast</button>
+        <button>Lunch</button>
+        <button>Dinner</button>
+        <button>Desert</button>
+      </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section class="recipes" id="recipes">
+        <h2>Popular Recipes</h2>
+
+        <div class="recipe-container">
+
+            <!-- Recipe 1 -->
+            <div class="recipe-card">
+                <img src="Images/Delicious Pasta.jpg" alt="Delicious pasta">
+
+                <div class="recipe-info">
+                    <h3>Creamy Pasta</h3>
+                    <p>A delicious creamy pasta for your perfect meal.</p>
+                    <span>⏱ 25 minutes</span>
+                    <button class="view-recipe">View Recipe</button>
+                </div>
+            </div>
+
+            <!-- Recipe 2 -->
+            <div class="recipe-card">
+                <img src="Images/Fresh Healthy Salad.jpg" alt="Fresh healthy salad">
+
+                <div class="recipe-info">
+                    <h3>Fresh Salad</h3>
+                    <p>A healthy and refreshing vegetable salad.</p>
+                    <span>⏱ 15 minutes</span>
+                    <button class="view-recipe">View Recipe</button>
+                </div>
+            </div>
+
+            <!-- Recipe 3 -->
+            <div class="recipe-card">
+                <img src="Images/Homemade Pizza.jpg" alt="Tasty pizza">
+
+                <div class="recipe-info">
+                    <h3>Homemade Pizza</h3>
+                    <p>Enjoy a cheesy pizza made with fresh ingredients.</p>
+                    <span>⏱ 40 minutes</span>
+                    <button class="view-recipe">View Recipe</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+     <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About RecipeNest</h2>
+        <p>
+            RecipeNest helps food lovers discover simple and delicious
+            recipes for everyday cooking.
+        </p>
+    </section>
+  </body>
+</html>
