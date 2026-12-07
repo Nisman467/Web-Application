@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f5ed, #e6f0e5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border: 2px solid #e87121;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+header{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container{
+    width: 100%;
+    background: transparent;
+    padding: 0;
+    border-radius: 16px;
+    box-shadow: none;
+}
+
+h1{
+    color: #e87121;
+    font-size: 38px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+h2{
+    color: #14532D;
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+h5{
+    color: #14532D;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.email, .password{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+label{
+    color: #1F2937;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input{
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #1F2937;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #39734a;
+    box-shadow: 0 0 5px rgba(57, 115, 74, 0.25);
+}
+
+input:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Links */
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0 25px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #113170;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #1e482b;
+    text-decoration: underline;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid;
+    border-radius: 8px;
+    color: rgb(21, 13, 13);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e87121;
+    color: #aaa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.back_link{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    text-decoration: none;
+    color: #e87121;
+    font-size: 16px;
+    font-weight: bold;
+
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    transform: translateY(-2px);
+}
