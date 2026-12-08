@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV</title>
+
+    <style>
+      img {
+        width: 300px; /* resize */
+        height: auto; /* keep proportions */
+        border: 4px solid #333;
+        border-radius: 12px; /* rounded corners */
+        box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+        transition:
+          transform 0.3s,
+          filter 0.3s;
+      }
+
+      .circle {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%; /* makes it a circle */
+        object-fit: cover; /* crops instead of stretching */
+      }
+
+      .grayscale {
+        filter: grayscale(100%);
+      }
+
+      table {
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        border: 1px solid;
+        padding: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Mr. Nisman Shrestha</h1>
+      <p>Computer Engineering stident who loves building things for the web</p>
+
+      <nav>
+        <a href="#about">About |</a>
+        <a href="#education">Education |</a>
+        <a href="#interests">Interests |</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- About me -->
+    <section id="about">
+      <div class="about">
+        <h2>About Me</h2>
+
+        <div class="img">
+          <img src="images/shiva1.jpg" />
+        </div>
+        <p>
+          I am a third-year computer engineering student. I enjoy solving
+          problems with code and I am learning web development this semester. In
+          my free time I like music and football. <br />
+          Visit
+          <a
+            href="https://developer.mozilla.org/en-US/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >MDN WEB Docs</a
+          >, my favourite palce to learn HTML.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+
+      <!-- Education table -->
+      <table>
+        <tr>
+          <th>Level</th>
+          <th>Institution</th>
+          <th>Year</th>
+        </tr>
+        <tr>
+          <td>Bachelor(running)</td>
+          <td>Engineering College</td>
+          <td>2023 - present</td>
+        </tr>
+        <tr>
+          <td>+2 Science</td>
+          <td>Higher Secondary School</td>
+          <td>2021 - 2023</td>
+        </tr>
+        <tr>
+          <td>SEE</td>
+          <td>Secondary School</td>
+          <td>2021</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Interests and Goals -->
+    <section id="interests">
+      <div class="interets">
+        <h2>Interests and Goals</h2>
+        <h3>My hobbies</h3>
+        <ul>
+          <li>Playing football</li>
+          <li>Listening music</li>
+          <li>Watching movies</li>
+          <li>Playing games</li>
+        </ul>
+      </div>
+      <div class="goals">
+        <h3>My goals this semester</h3>
+        <ul>
+          <li>Building my own portfolio website</li>
+          <li>Learn Javascript</li>
+          <li>Build a interesting softwares</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+     <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <form action="#" method="post">
+          <label for="text">Full name: </label>
+          <input type="text">
+          <br><br>
+          <label for="email">Email: </label>
+          <input type="email">
+          <br><br>
+          <label for="text">Phone (10 digits): </label>
+          <input type="text">
+
+          <br><br>
+
+          <!-- Gender with radio button -->
+          <fieldset>
+            <legend>Gender</legend>
+            <label><input type="radio" name="gender" value="male">Male</label>
+            <label><input type="radio" name="gender" value="female">Female</label>
+            <label><input type="radio" name="gender" value="other">Other</label>
+          </fieldset>
+          
+          <br>
+          <label for="programs">Program: </label>
+          <select name="programs">
+            <option value="">-- Select --</option>
+            <option value="bct">BCT</option>
+            <option value="bei">BEI</option>
+            <option value="bce">BCE</option>
+            <option value="bsccsit">BSC CSIT</option>
+          </select>
+          <br><br>
+
+          <!-- Interests -->
+          <fieldset>
+            <legend>Interests</legend>
+            <label><input type="checkbox" name="interests" value="web development">Web Development</label>
+            <label><input type="checkbox" name="interests" value="ai">AI</label>
+            <label><input type="checkbox" name="interests" value="networks">Networks</label>
+          </fieldset>
+            <br>
+          <!-- Message box -->
+           <label for="text">Message:</label>
+           <br>
+           <textarea name="message" id="message"></textarea>
+        </form>
+      </div>
+
+      <br>
+      <!-- submit button -->
+      <button type="submit">Send</button>
+     </section>
+
+     <br>
+     <!-- footer section -->
+      <footer><p>&copy; 2026 Nisman Shrestha | <a href="#top">Back to top</a></p></footer>
+  </body>
+</html>
