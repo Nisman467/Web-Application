@@ -33,7 +33,7 @@ jobs:
       - name: Upload RecipeNest folder
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './RecipeNest'
+          path: '.'
 
       - name: Deploy to GitHub Pages
         id: deployment
