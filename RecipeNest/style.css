@@ -381,3 +381,97 @@ header {
         font-size: 30px;
     }
 }
+
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.nav-link {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link a,
+.mobile-menu a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Hamburger button */
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-btn span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: #e87121;
+    margin: 5px;
+    border-radius: 3px;
+}
+
+/* Mobile menu */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 260px;
+    height: 100vh;
+    background: white;
+    z-index: 1001;
+    padding: 70px 25px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    transition: left 0.3s ease;
+}
+
+.mobile-menu.active {
+    left: 0;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* Background overlay */
+.overlay-menu {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.overlay-menu.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-link {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
