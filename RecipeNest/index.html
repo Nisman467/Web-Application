@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Recipe - Discover Delicious Recipes</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
@@ -13,14 +13,35 @@
         <h1 class="logo">RecipeNest</h1>
 
         <ul class="nav-link">
-          <li><a href="#home">home</a></li>
+          <li><a href="#home">Home</a></li>
           <li><a href="#recipes">Recipes</a></li>
           <li><a href="#categories">Categories</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#" onclick="openLogin()">Login</a></li>
         </ul>
       </nav>
+
+      <!-- Hamburger Menu option for mobile phones -->
+      <button class="menu-btn" id="menuBtn" aria-label="Open Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </header>
+
+    <div class="overlayMenu" id="overlay-menu"></div>
+
+    <nav class="mobile-menu" id="mobileMenu">
+      <button class="close-btn" id="closeBtn" aria-label="Close menu">
+        &times;
+      </button>
+
+      <a href="index.html">Home</a>
+      <a href="#recipes">Recipes</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+      <a href="#" onclick="openLogin()">Login</a>
+    </nav>
 
     <!--   Hero-Section   -->
     <section class="hero" id="home">
@@ -53,60 +74,58 @@
 
     <!-- Recipes Section -->
     <section class="recipes" id="recipes">
-        <h2>Popular Recipes</h2>
+      <h2>Popular Recipes</h2>
 
-        <div class="recipe-container">
+      <div class="recipe-container">
+        <!-- Recipe 1 -->
+        <div class="recipe-card">
+          <img src="Images/Delicious Pasta.jpg" alt="Delicious pasta" />
 
-            <!-- Recipe 1 -->
-            <div class="recipe-card">
-                <img src="Images/Delicious Pasta.jpg" alt="Delicious pasta">
-
-                <div class="recipe-info">
-                    <h3>Creamy Pasta</h3>
-                    <p>A delicious creamy pasta for your perfect meal.</p>
-                    <span>⏱ 25 minutes</span>
-                    <button class="view-recipe">View Recipe</button>
-                </div>
-            </div>
-
-            <!-- Recipe 2 -->
-            <div class="recipe-card">
-                <img src="Images/Fresh Healthy Salad.jpg" alt="Fresh healthy salad">
-
-                <div class="recipe-info">
-                    <h3>Fresh Salad</h3>
-                    <p>A healthy and refreshing vegetable salad.</p>
-                    <span>⏱ 15 minutes</span>
-                    <button class="view-recipe">View Recipe</button>
-                </div>
-            </div>
-
-            <!-- Recipe 3 -->
-            <div class="recipe-card">
-                <img src="Images/Homemade Pizza.jpg" alt="Tasty pizza">
-
-                <div class="recipe-info">
-                    <h3>Homemade Pizza</h3>
-                    <p>Enjoy a cheesy pizza made with fresh ingredients.</p>
-                    <span>⏱ 40 minutes</span>
-                    <button class="view-recipe">View Recipe</button>
-                </div>
-            </div>
-
+          <div class="recipe-info">
+            <h3>Creamy Pasta</h3>
+            <p>A delicious creamy pasta for your perfect meal.</p>
+            <span>⏱ 25 minutes</span>
+            <button class="view-recipe">View Recipe</button>
+          </div>
         </div>
+
+        <!-- Recipe 2 -->
+        <div class="recipe-card">
+          <img src="Images/Fresh Healthy Salad.jpg" alt="Fresh healthy salad" />
+
+          <div class="recipe-info">
+            <h3>Fresh Salad</h3>
+            <p>A healthy and refreshing vegetable salad.</p>
+            <span>⏱ 15 minutes</span>
+            <button class="view-recipe">View Recipe</button>
+          </div>
+        </div>
+
+        <!-- Recipe 3 -->
+        <div class="recipe-card">
+          <img src="Images/Homemade Pizza.jpg" alt="Tasty pizza" />
+
+          <div class="recipe-info">
+            <h3>Homemade Pizza</h3>
+            <p>Enjoy a cheesy pizza made with fresh ingredients.</p>
+            <span>⏱ 40 minutes</span>
+            <button class="view-recipe">View Recipe</button>
+          </div>
+        </div>
+      </div>
     </section>
 
-     <!-- About Section -->
+    <!-- About Section -->
     <section class="about" id="about">
-        <h2>About RecipeNest</h2>
-        <p>
-            RecipeNest helps food lovers discover simple and delicious
-            recipes for everyday cooking.
-        </p>
+      <h2>About RecipeNest</h2>
+      <p>
+        RecipeNest helps food lovers discover simple and delicious recipes for
+        everyday cooking.
+      </p>
     </section>
 
     <!-- Login form -->
-     <div id="overlay" onclick="closeLogin()">
+    <div id="overlay" onclick="closeLogin()">
       <div class="login-wrapper" onclick="event.stopPropagation()">
         <header>
           <h1>RecipeNest</h1>
@@ -147,24 +166,26 @@
           <h2>Sign up</h2>
           <h5>Create your RecipeNest Account</h5>
         </header>
-        
+
         <main class="main">
           <div class="container">
             <form action="#" method="post">
               <div class="email">
-                <label for="email" placeholder="john.rai@gmail.com">Email</label>
+                <label for="email" placeholder="john.rai@gmail.com"
+                  >Email</label
+                >
                 <input type="email" />
               </div>
               <div class="password">
                 <label for="password">New Password</label>
                 <input type="password" />
               </div>
-              
+
               <div class="password">
                 <label for="password">Confirm Password</label>
                 <input type="password" />
               </div>
-              
+
               <button type="submit">Register</button>
             </form>
           </div>
@@ -172,8 +193,7 @@
       </div>
     </div>
 
-
     <!-- connecting the js file -->
-     <script src="./script.js"></script>
+    <script src="./script.js"></script>
   </body>
 </html>
