@@ -11,15 +11,21 @@ body {
     color: #222;
 }
 
-/* Header */
+
 header {
     background: #222;
     color: white;
     padding: 20px 8%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
+
 
 .links {
     display: flex;
@@ -169,27 +175,54 @@ footer {
     padding: 20px;
 }
 
+/* Hamburger Menu */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 24px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    border-radius: 5px;
+}
+
 /* Mobile */
-@media (max-width: 600px) {
+@media screen and (max-width: 768px) {
+
     header {
-        flex-direction: column;
-        gap: 20px;
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: flex;
     }
 
     .links {
-        flex-wrap: wrap;
-        justify-content: center;
+        display: none;
+        flex-direction: column;
+        width: 100%;
     }
 
-    .hero h2 {
-        font-size: 27px;
+    .links.active {
+        display: flex;
     }
 
-    .search-box input {
-        width: 65%;
-    }
-
-    .cart-item {
-        flex-wrap: wrap;
-    }
+    .links a {
+    padding: 12px;
+    text-align: center;
 }
+}
+
