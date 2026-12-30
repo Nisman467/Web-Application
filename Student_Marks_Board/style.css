@@ -129,6 +129,34 @@ input::placeholder {
   font-weight: bold;
 }
 
+#outputList {
+    list-style: none;
+    padding: 0;
+}
+
+#outputList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+}
+
+.delete-btn {
+    background-color: #e63946;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c1121f;
+}
+
 /* Footer */
 footer {
   margin-top: auto;
